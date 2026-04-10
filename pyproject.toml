@@ -10,9 +10,9 @@ readme = "README.md"
 requires-python = ">=3.8"
 license = {text = "MIT"}
 authors = [
-    {name = "Yader Quiroga", email = ""},
-    {name = "Rosa Lopez", email = ""},
-    {name = "Diego Garzon", email = ""}
+    {name = "Yader Ibraldo Quiroga Torres", email = "yiquirogat@udistrital.edu.co"},
+    {name = "Rosa Alejandra Lopez Lizarazo", email = "ralopez@udistrital.edu.co"},
+    {name = "Diego Alejandro Garzon Rodriguez", email = "dagarzon@udistrital.edu.co"}
 ]
 keywords = ["machine-learning", "semi-supervised-learning", "classification"]
 classifiers = [

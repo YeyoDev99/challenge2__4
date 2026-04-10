@@ -142,3 +142,5 @@ models/
 data/*.csv
 data/*.xlsx
 logs/*.log
+
+!data/Electric_Vehicle_Population_Data.csv
