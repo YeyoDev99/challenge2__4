@@ -415,6 +415,22 @@ Result: The same commands always generate the same results.
 
 ---
 
+## Video
+[Watch video on YouTube](https://www.youtube.com/watch?v=qGwrRnInUYk)
+# Contents
+
+- **0:00 - Introduction and Backend Architecture**: Jar Kyoga introduces the project structure, which is divided into the `data_loader.py` module for data engineering and `training_SSL.py` for semi-supervised logic.
+- **1:15 - Stratification and Data Cleaning**: This section details the feature cleaning process and the stratified split of data (10% labeled, 70% unlabeled, and 20% for testing), ensuring the model does not "peek" at answers within the unlabeled pool.
+- **1:30 - Self-Training Classifier Logic**: An explanation of the iterative algorithm that only accepts new labels if the model's confidence is above 90%, which prevents training noise from corrupting the results.
+- **2:25 - Statistical Rigor and Reproducibility**: A description of the use of three specific random seeds (42, 123, 456) to generate logs that capture the mean and standard deviation for every performance metric,.
+- **3:15 - Electric Vehicle Dataset Overview**: Rosal describes the Electric Vehicle Population Data set, which contains real-world data on vehicles registered in the U.S., including variables like manufacturer and model.
+- **5:30 - Pre-processing and Data Leakage Prevention**: Explanation of the removal of variables such as "electric range" and "vehicle model/make" that could uniquely identify vehicles or directly predict the target, causing artificial results,.
+- **6:25 - Supervised Baseline Model Results**: Presentation of the performance for Logistic Regression (88% accuracy) and Random Forest (95.2%), noting that the latter captures important non-linear relationships in the data.
+- **7:05 - Semi-Supervised Learning (SSL) Evaluation**: An analysis of why the SSL approach (95.1% accuracy) did not significantly improve upon the supervised baseline, likely because the initial 10% of labeled data was already sufficient for high performance,.
+- **8:25 - Confidence Threshold Optimization**: A final discussion on testing confidence thresholds ranging from 0.6 to 0.9, concluding that 0.8 provided the best balance for classifying electric and hybrid vehicles.
+
+---
+
 ## Credits and Attribution
 
 **Group 4:**
